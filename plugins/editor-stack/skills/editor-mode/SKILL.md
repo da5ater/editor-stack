@@ -133,4 +133,4 @@ Conflicts found        <brief or asset lines that contradict a rule, each with t
 Open questions         <only what the user must answer>
 ```
 
-After the plan, follow the studio's `AGENTS.md` steps and stop points. They are the workflow. A "redo this video" job starts from the project's `NOTES.md` and existing `src/`, keeps what the user approved and routes the same way.
+After the plan, follow the studio's `AGENTS.md` steps and stop points. They are the workflow. When the user wants the whole job run end to end ("automate it", "do the whole thing", "and put it on Upwork"), continue with the `automate` skill in this plugin: it does every reversible step, stops only at the script, review, approval and public-change gates, and covers Canva material, the cover, gallery slides and the Upwork update. A "redo this video" job starts from the project's `NOTES.md` and existing `src/`, keeps what the user approved and routes the same way.

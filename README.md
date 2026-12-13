@@ -22,6 +22,10 @@ The video skills each assume they run alone. Left to themselves they ask five se
 
 The 16 conflicts found between the skills, and how each is settled, are in [skill-map.md](plugins/editor-stack/skills/editor-mode/references/skill-map.md).
 
+## Automate
+
+`/automate` (or "do the whole thing", "and put it on Upwork") runs a portfolio job end to end under editor-mode's routing. It does every reversible step itself and stops only at four gates: the script, the review, the approval, and any public change. Along the way it covers voice fixes, the user's downloaded SFX packs, human-made Canva music and hand-drawn elements, the final render, the cover, the gallery slides, and the Upwork project update in Chrome. See [automate/SKILL.md](plugins/editor-stack/skills/automate/SKILL.md).
+
 ## Always-on rules
 
 Warm light by default. No glow, neon or gradients. Real assets only. Captions in Mohamed's own words. Portfolio copy written as the builder of the whole project.
@@ -55,7 +59,7 @@ Warm light by default. No glow, neon or gradients. Real assets only. Captions in
 ## Install
 
 ```bash
-claude plugin marketplace add ~/Personal/editor-stack
+claude plugin marketplace add da5ater/editor-stack
 ```
 
 ```bash
@@ -82,6 +86,7 @@ plugins/editor-stack/
   hooks/                                 SessionStart: prints the editor-mode pointer
   skills/editor-mode/SKILL.md            the router
   skills/editor-mode/references/skill-map.md
+  skills/automate/SKILL.md               end-to-end run: script → final → cover → Upwork
 ```
 
 ## How it was built
