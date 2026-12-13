@@ -7,7 +7,7 @@
       "name": "editor-stack",
       "source": "./plugins/editor-stack",
       "description": "editor-mode: one intake, one owner per job (look, camera, QA, script), critic gate off by default.",
-      "version": "0.2.1"
+      "version": "0.2.2"
     }
   ]
 }

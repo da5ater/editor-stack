@@ -59,7 +59,7 @@ Do this in Claude in Chrome, on the user's own profile.
 4. Go through **Next: Preview** and **Next: Thumbnail**, upload the cover into the cropper's file input, and **Save**. Saving publishes the project.
 5. Reopen the public profile and check the card's thumbnail and the video's duration. Close every tab you opened.
 
-Browser work must never take over the user's screen. Keep Chrome on a background workspace, never focus, maximize or resize the user's windows, and prefer JS, `find` and `read_page` over screenshots. If the Chrome page area is too short to work in (check `innerHeight`), ask the user to fix it. Never restart Chrome mid-job: a restart signs the user out of Upwork, and signing in is theirs to do.
+Browser work must never take over the user's screen. Keep Chrome on a background workspace, never focus, maximize or resize the user's windows, and drive pages with `javascript_tool` (DOM clicks, reading state), `find` and `read_page`. Mouse actions, screenshots and file uploads activate the Chrome window, and the window manager may then jump the user's screen to it. Use them only when there is no script route, keep them to one short burst, and warn the user first. If the Chrome page area is too short to work in (check `innerHeight`), ask the user to fix it. Never restart Chrome mid-job: a restart signs the user out of Upwork, and signing in is theirs to do.
 
 ### 7. Persist
 Append the session to `NOTES.md`: decisions, each words-file fix, which packs and Canva assets were used, what is public and where. Commit under the personal git profile.

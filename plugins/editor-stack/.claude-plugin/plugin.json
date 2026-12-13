@@ -1,6 +1,6 @@
 {
   "name": "editor-stack",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Routes a video job through the installed video skills so they work as one system. Front door: editor-mode.",
   "author": { "name": "Mohamed Dev", "url": "https://github.com/da5ater" },
   "license": "MIT",
