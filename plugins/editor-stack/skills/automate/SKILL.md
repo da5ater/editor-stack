@@ -37,7 +37,7 @@ At each gate, send one push notification that leads with what the user must do. 
 - **Downloaded packs** (the user's Downloads, MegaBasterd, Torrents): use them for SFX (soft whooshes, one tonal boom, a riser into a hit, a tonal signal at the CTA) and at most one film burn. Skip light leaks (no glow) and retro looks such as VHS, CRT and punch holes. Ask once whether the packs are licensed for a public portfolio.
 - **Canva** (the user's Canva Business account in Chrome): use human-made material that the agent customises, never Canva's AI generators.
   - Music: search Audio, pick a human composer's instrumental, add it to a scratch video design, then Share → Download MP4 and extract the audio. Cut a bed from the track's opening plus its real ending, and loudnorm it to −16 LUFS.
-  - Hand-drawn elements (arrows, circles, underlines, checks, quote marks): put each on its own page of a scratch design, then download it as PNG with a transparent background and recolour it to the accent.
+  - Hand-drawn elements (arrows, circles, underlines, checks, quote marks): in a blank 16:9 presentation, put each element on its own page, then download all pages as PNG at 3× with a transparent background. Trim each with `magick -trim`, recolour it to the accent with `-fill <accent> -colorize 100`, and use it as a mark on the slides. No handwritten words: those would be copy the user never wrote.
   - The Canva connector may be signed in to a different account than Chrome. If export says "not allowed", use Chrome.
 
 ### 4. Build, self-check, review (gate)
@@ -59,7 +59,7 @@ Do this in Claude in Chrome, on the user's own profile.
 4. Go through **Next: Preview** and **Next: Thumbnail**, upload the cover into the cropper's file input, and **Save**. Saving publishes the project.
 5. Reopen the public profile and check the card's thumbnail and the video's duration. Close every tab you opened.
 
-If the Chrome page area is too short to work in (check `innerHeight`), ask the user to close DevTools or a side panel. Do not resize their windows.
+Browser work must never take over the user's screen. Keep Chrome on a background workspace, never focus, maximize or resize the user's windows, and prefer JS, `find` and `read_page` over screenshots. If the Chrome page area is too short to work in (check `innerHeight`), ask the user to fix it. Never restart Chrome mid-job: a restart signs the user out of Upwork, and signing in is theirs to do.
 
 ### 7. Persist
 Append the session to `NOTES.md`: decisions, each words-file fix, which packs and Canva assets were used, what is public and where. Commit under the personal git profile.
