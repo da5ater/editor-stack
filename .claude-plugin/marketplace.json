@@ -1,0 +1,13 @@
+{
+  "name": "editor-stack",
+  "owner": { "name": "Mohamed Dev", "url": "https://github.com/da5ater" },
+  "description": "Routes a video job through the installed video skills so they work as one system.",
+  "plugins": [
+    {
+      "name": "editor-stack",
+      "source": "./plugins/editor-stack",
+      "description": "editor-mode: one intake, one owner per job (look, camera, QA, script), critic gate off by default.",
+      "version": "0.1.1"
+    }
+  ]
+}
